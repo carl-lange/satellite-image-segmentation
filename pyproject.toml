@@ -1,5 +1,5 @@
 [tool.poetry]
-name = "road-segmentation-satellite"
+name = "satellite-image-segmentation"
 version = "0.1.0"
 description = ""
 authors = ["carl-lange <carlantonlange@gmail.com>"]
