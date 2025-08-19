@@ -1,0 +1,40 @@
+[tool.poetry]
+name = "road-segmentation-satellite"
+version = "0.1.0"
+description = ""
+authors = ["carl-lange <carlantonlange@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "3.12.4"
+networkx = "^3.4.2"
+pandas = "^2.2.3"
+matplotlib = "^3.9.2"
+numpy = "^1.22.0"
+scikit-learn = "^1.5.1"
+seaborn = "^0.13.2"
+imageio = "^2.36.1"
+graphviz = "0.20.3"
+notebook = "^7.3.2"
+sns = "^0.1"
+cython = "^3.0.11"
+scikit-surprise = "^1.1.4"
+google = "^3.0.0"
+rasterio = "^1.4.3"
+tensorflow = "2.18.0"
+tqdm = "^4.62.3"
+pydot = "^1.4.2"
+visualkeras = "^0.1.4"
+spacy = "3.8.4"
+geopy = "2.4.1"
+black = "^25.1.0"
+
+[tool.black]
+line-length = 140
+target-version = ['py312']
+
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

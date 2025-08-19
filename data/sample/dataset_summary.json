@@ -1,0 +1,37 @@
+{
+  "dataset_name": "Sample Satellite Road Segmentation Dataset",
+  "version": "1.0.0",
+  "num_samples": 5000,
+  "image_size": [
+    224,
+    224,
+    5
+  ],
+  "num_classes": 6,
+  "classes": [
+    "Impervious surface",
+    "Building",
+    "Tree",
+    "Low vegetation",
+    "Car",
+    "Clutter/Background"
+  ],
+  "class_mapping": {
+    "Impervious surface": 0,
+    "Building": 1,
+    "Tree": 2,
+    "Low vegetation": 3,
+    "Car": 4,
+    "Clutter/Background": 5
+  },
+  "bands": [
+    "Red",
+    "Green",
+    "Blue",
+    "Elevation",
+    "Infrared"
+  ],
+  "data_format": "Placeholder text files (production would use GeoTIFF)",
+  "coordinate_system": "EPSG:4326",
+  "purpose": "Educational demonstration of satellite road segmentation",
+}
